@@ -38,7 +38,7 @@ Total: **54,022** lines of code across **388** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 2,975 · **Forks**: 166 · **Open issues**: 318 · **Contributors**: 61
+- **Stars**: 2,978 · **Forks**: 166 · **Open issues**: 318 · **Contributors**: 61
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **54,022** lines of code across **388** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 0 | 1 | 8 | 2 | 4 | 1 |
-| last60d | 2026-10-05 | 1 | 3 | 18 | 4 | 8 | 16 |
-| 90d | 2026-09-05 | 1 | 6 | 21 | 9 | 10 | 22 |
-| last180d | 2026-06-07 | 4 | 8 | 22 | 29 | 14 | 51 |
-| 360d | 2025-12-09 | 10 | 22 | 24 | 62 | 16 | 190 |
-| last720d | 2024-12-14 | 20 | 64 | 25 | 131 | 18 | 389 |
+| 30d | 2026-11-05 | 0 | 1 | 8 | 2 | 4 | 1 |
+| last60d | 2026-10-06 | 1 | 3 | 18 | 3 | 8 | 16 |
+| 90d | 2026-09-06 | 1 | 5 | 21 | 9 | 10 | 22 |
+| last180d | 2026-06-08 | 4 | 8 | 22 | 29 | 14 | 51 |
+| 360d | 2025-12-10 | 10 | 22 | 24 | 62 | 16 | 190 |
+| last720d | 2024-12-15 | 20 | 64 | 25 | 131 | 18 | 388 |
 
 ## Release assets
 
@@ -78,4 +78,4 @@ Install metadata for process-compose lives in the [x-cmd/install](https://github
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T03:34:59Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T09:17:06Z._
