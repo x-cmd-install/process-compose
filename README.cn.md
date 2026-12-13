@@ -38,22 +38,22 @@ x install process-compose
 
 ## 流行度
 
-- **Star**: 2,988 · **Fork**: 166 · **开放 issue**: 319 · **贡献者**: 61
+- **Star**: 2,989 · **Fork**: 167 · **开放 issue**: 319 · **贡献者**: 61
 
 ## 累计统计
 
-- **发布数**: 73 · **已合并 PR**: 110 · **开放 PR**: 25 · **已关闭 issue**: 302 · **开放 issue**: 17 · **提交数**: 880
+- **发布数**: 73 · **已合并 PR**: 110 · **开放 PR**: 27 · **已关闭 issue**: 302 · **开放 issue**: 17 · **提交数**: 880
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 0 | 1 | 6 | 1 | 3 | 1 |
-| last60d | 2026-10-13 | 1 | 3 | 15 | 3 | 6 | 12 |
-| 90d | 2026-09-13 | 1 | 4 | 21 | 8 | 10 | 18 |
-| last180d | 2026-06-15 | 4 | 8 | 22 | 29 | 13 | 49 |
-| 360d | 2025-12-17 | 10 | 22 | 24 | 62 | 15 | 190 |
-| last720d | 2024-12-22 | 19 | 64 | 25 | 132 | 17 | 378 |
+| 30d | 2026-11-13 | 0 | 1 | 8 | 1 | 3 | 0 |
+| last60d | 2026-10-14 | 1 | 2 | 17 | 3 | 6 | 6 |
+| 90d | 2026-09-14 | 1 | 4 | 23 | 8 | 10 | 18 |
+| last180d | 2026-06-16 | 4 | 8 | 24 | 29 | 13 | 45 |
+| 360d | 2025-12-18 | 10 | 22 | 26 | 62 | 15 | 190 |
+| last720d | 2024-12-23 | 19 | 64 | 27 | 132 | 17 | 378 |
 
 ## Release 资产
 
@@ -69,6 +69,15 @@ x install process-compose
 | [process-compose_windows_amd64.zip](https://github.com/F1bonacc1/process-compose/releases/download/v1.124.0/process-compose_windows_amd64.zip) | 15.5 MiB | `native/win/x64` |
 | [process-compose_windows_arm64.zip](https://github.com/F1bonacc1/process-compose/releases/download/v1.124.0/process-compose_windows_arm64.zip) | 14.1 MiB | `native/win/arm64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/process-compose) 上共有 **14** 个发行版报告此项目。**6** 个 ✅ 已是最新上游版本，**7** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Arch | `1.124.0` | ✅ latest |
+| Nix unstable | `1.124.0` | ✅ latest |
+
 ## 改进这些数据
 
 process-compose 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `process-compose` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -78,4 +87,4 @@ process-compose 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/i
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261212.yml` · 2026-12-12T16:29:36Z._
+_数据快照: `data/card/261213.yml` · 2026-12-13T15:03:30Z._

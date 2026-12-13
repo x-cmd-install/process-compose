@@ -38,22 +38,22 @@ Total: **54,022** lines of code across **388** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 2,988 · **Forks**: 166 · **Open issues**: 319 · **Contributors**: 61
+- **Stars**: 2,989 · **Forks**: 167 · **Open issues**: 319 · **Contributors**: 61
 
 ## Totals (cumulative)
 
-- **Releases**: 73 · **Merged PRs**: 110 · **Open PRs**: 25 · **Closed issues**: 302 · **Open issues**: 17 · **Commits**: 880
+- **Releases**: 73 · **Merged PRs**: 110 · **Open PRs**: 27 · **Closed issues**: 302 · **Open issues**: 17 · **Commits**: 880
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 0 | 1 | 6 | 1 | 3 | 1 |
-| last60d | 2026-10-13 | 1 | 3 | 15 | 3 | 6 | 12 |
-| 90d | 2026-09-13 | 1 | 4 | 21 | 8 | 10 | 18 |
-| last180d | 2026-06-15 | 4 | 8 | 22 | 29 | 13 | 49 |
-| 360d | 2025-12-17 | 10 | 22 | 24 | 62 | 15 | 190 |
-| last720d | 2024-12-22 | 19 | 64 | 25 | 132 | 17 | 378 |
+| 30d | 2026-11-13 | 0 | 1 | 8 | 1 | 3 | 0 |
+| last60d | 2026-10-14 | 1 | 2 | 17 | 3 | 6 | 6 |
+| 90d | 2026-09-14 | 1 | 4 | 23 | 8 | 10 | 18 |
+| last180d | 2026-06-16 | 4 | 8 | 24 | 29 | 13 | 45 |
+| 360d | 2025-12-18 | 10 | 22 | 26 | 62 | 15 | 190 |
+| last720d | 2024-12-23 | 19 | 64 | 27 | 132 | 17 | 378 |
 
 ## Release assets
 
@@ -69,6 +69,15 @@ Total: **54,022** lines of code across **388** files in the top 5 languages.
 | [process-compose_windows_amd64.zip](https://github.com/F1bonacc1/process-compose/releases/download/v1.124.0/process-compose_windows_amd64.zip) | 15.5 MiB | `native/win/x64` |
 | [process-compose_windows_arm64.zip](https://github.com/F1bonacc1/process-compose/releases/download/v1.124.0/process-compose_windows_arm64.zip) | 14.1 MiB | `native/win/arm64` |
 
+## Distribution status
+
+Reported by **14** distros on [repology.org](https://repology.org/project/process-compose). **6** are ✅ on the latest upstream release, **7** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `1.124.0` | ✅ latest |
+| Nix unstable | `1.124.0` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for process-compose lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `process-compose` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -78,4 +87,4 @@ Install metadata for process-compose lives in the [x-cmd/install](https://github
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T16:29:35Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T15:03:29Z._
