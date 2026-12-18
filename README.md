@@ -38,22 +38,22 @@ Total: **54,025** lines of code across **388** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 2,991 · **Forks**: 167 · **Open issues**: 319 · **Contributors**: 62
+- **Stars**: 2,993 · **Forks**: 167 · **Open issues**: 319 · **Contributors**: 62
 
 ## Totals (cumulative)
 
-- **Releases**: 73 · **Merged PRs**: 111 · **Open PRs**: 26 · **Closed issues**: 302 · **Open issues**: 17 · **Commits**: 882
+- **Releases**: 73 · **Merged PRs**: 111 · **Open PRs**: 27 · **Closed issues**: 302 · **Open issues**: 17 · **Commits**: 882
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 0 | 1 | 7 | 0 | 3 | 1 |
-| last60d | 2026-10-18 | 1 | 3 | 13 | 3 | 6 | 7 |
-| 90d | 2026-09-18 | 1 | 5 | 22 | 8 | 10 | 19 |
-| last180d | 2026-06-20 | 3 | 9 | 23 | 26 | 13 | 46 |
-| 360d | 2025-12-22 | 10 | 23 | 25 | 61 | 15 | 191 |
-| last720d | 2024-12-27 | 19 | 65 | 26 | 131 | 17 | 380 |
+| 30d | 2026-11-18 | 0 | 1 | 8 | 0 | 2 | 1 |
+| last60d | 2026-10-19 | 1 | 3 | 14 | 3 | 5 | 7 |
+| 90d | 2026-09-19 | 1 | 5 | 23 | 8 | 10 | 19 |
+| last180d | 2026-06-21 | 3 | 9 | 24 | 26 | 13 | 46 |
+| 360d | 2025-12-23 | 10 | 23 | 26 | 61 | 15 | 191 |
+| last720d | 2024-12-28 | 19 | 65 | 27 | 131 | 17 | 380 |
 
 ## Release assets
 
@@ -78,4 +78,4 @@ Install metadata for process-compose lives in the [x-cmd/install](https://github
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T08:47:06Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T06:01:58Z._
