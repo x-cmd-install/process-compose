@@ -14,11 +14,11 @@ x install process-compose
 
 ## Code insight
 
-Total: **54,025** lines of code across **388** files in the top 5 languages.
+Total: **54,088** lines of code across **389** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 41,361 | 3,445 | 4,495 | 256 |
+| Go | 41,424 | 3,451 | 4,502 | 257 |
 | Json | 4,215 | 0 | 0 | 14 |
 | Yaml | 4,088 | 119 | 305 | 84 |
 | Python | 1,453 | 47 | 251 | 13 |
@@ -33,27 +33,27 @@ Total: **54,025** lines of code across **388** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.124.0` (2026-10-26)
-- **Last commit**: 2026-12-13
+- **Last commit**: 2026-12-18
 - **Assets in release**: 9
 
 ## Popularity
 
-- **Stars**: 2,993 · **Forks**: 167 · **Open issues**: 319 · **Contributors**: 62
+- **Stars**: 2,993 · **Forks**: 170 · **Open issues**: 319 · **Contributors**: 63
 
 ## Totals (cumulative)
 
-- **Releases**: 73 · **Merged PRs**: 111 · **Open PRs**: 27 · **Closed issues**: 302 · **Open issues**: 17 · **Commits**: 882
+- **Releases**: 73 · **Merged PRs**: 113 · **Open PRs**: 27 · **Closed issues**: 305 · **Open issues**: 14 · **Commits**: 886
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 0 | 1 | 8 | 0 | 2 | 1 |
-| last60d | 2026-10-19 | 1 | 3 | 14 | 3 | 5 | 7 |
-| 90d | 2026-09-19 | 1 | 5 | 23 | 8 | 10 | 19 |
-| last180d | 2026-06-21 | 3 | 9 | 24 | 26 | 13 | 46 |
-| 360d | 2025-12-23 | 10 | 23 | 26 | 61 | 15 | 191 |
-| last720d | 2024-12-28 | 19 | 65 | 27 | 131 | 17 | 380 |
+| 30d | 2026-11-19 | 0 | 3 | 10 | 0 | 1 | 3 |
+| last60d | 2026-10-20 | 1 | 5 | 15 | 2 | 5 | 9 |
+| 90d | 2026-09-20 | 1 | 7 | 22 | 10 | 7 | 21 |
+| last180d | 2026-06-22 | 3 | 11 | 24 | 29 | 10 | 48 |
+| 360d | 2025-12-24 | 10 | 25 | 26 | 64 | 12 | 193 |
+| last720d | 2024-12-29 | 19 | 67 | 27 | 133 | 14 | 384 |
 
 ## Release assets
 
@@ -69,6 +69,15 @@ Total: **54,025** lines of code across **388** files in the top 5 languages.
 | [process-compose_windows_amd64.zip](https://github.com/F1bonacc1/process-compose/releases/download/v1.124.0/process-compose_windows_amd64.zip) | 15.5 MiB | `native/win/x64` |
 | [process-compose_windows_arm64.zip](https://github.com/F1bonacc1/process-compose/releases/download/v1.124.0/process-compose_windows_arm64.zip) | 14.1 MiB | `native/win/arm64` |
 
+## Distribution status
+
+Reported by **14** distros on [repology.org](https://repology.org/project/process-compose). **7** are ✅ on the latest upstream release, **6** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `1.124.0` | ✅ latest |
+| Nix unstable | `1.124.0` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for process-compose lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `process-compose` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -78,4 +87,4 @@ Install metadata for process-compose lives in the [x-cmd/install](https://github
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T06:01:58Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T05:44:54Z._
