@@ -14,13 +14,13 @@ x install process-compose
 
 ## 代码洞察
 
-合计: **54,088** 行代码（覆盖前 5 种语言、共 **389** 个文件）。
+合计: **57,200** 行代码（覆盖前 5 种语言、共 **404** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 41,424 | 3,451 | 4,502 | 257 |
-| Json | 4,215 | 0 | 0 | 14 |
-| Yaml | 4,088 | 119 | 305 | 84 |
+| Go | 44,020 | 3,775 | 4,716 | 272 |
+| Json | 4,521 | 0 | 0 | 14 |
+| Yaml | 4,298 | 119 | 306 | 84 |
 | Python | 1,453 | 47 | 251 | 13 |
 | Sh | 851 | 121 | 118 | 21 |
 
@@ -32,51 +32,42 @@ x install process-compose
 
 ## 发布
 
-- **最新版本**: `v1.124.0` (2026-10-26)
-- **最近提交**: 2026-12-18
+- **最新版本**: `v1.130.0` (2026-12-19)
+- **最近提交**: 2026-12-19
 - **Release 含资产**: 9 个
 
 ## 流行度
 
-- **Star**: 2,993 · **Fork**: 170 · **开放 issue**: 319 · **贡献者**: 63
+- **Star**: 2,996 · **Fork**: 170 · **开放 issue**: 319 · **贡献者**: 65
 
 ## 累计统计
 
-- **发布数**: 73 · **已合并 PR**: 113 · **开放 PR**: 27 · **已关闭 issue**: 305 · **开放 issue**: 14 · **提交数**: 886
+- **发布数**: 74 · **已合并 PR**: 120 · **开放 PR**: 12 · **已关闭 issue**: 313 · **开放 issue**: 6 · **提交数**: 924
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 0 | 3 | 10 | 0 | 1 | 3 |
-| last60d | 2026-10-20 | 1 | 5 | 15 | 2 | 5 | 9 |
-| 90d | 2026-09-20 | 1 | 7 | 22 | 10 | 7 | 21 |
-| last180d | 2026-06-22 | 3 | 11 | 24 | 29 | 10 | 48 |
-| 360d | 2025-12-24 | 10 | 25 | 26 | 64 | 12 | 193 |
-| last720d | 2024-12-29 | 19 | 67 | 27 | 133 | 14 | 384 |
+| 30d | 2026-11-20 | 1 | 8 | 1 | 1 | 0 | 15 |
+| last60d | 2026-10-21 | 2 | 11 | 3 | 7 | 0 | 24 |
+| 90d | 2026-09-21 | 2 | 13 | 8 | 15 | 2 | 39 |
+| last180d | 2026-06-23 | 4 | 18 | 9 | 37 | 2 | 73 |
+| 360d | 2025-12-25 | 11 | 32 | 11 | 72 | 4 | 211 |
+| last720d | 2024-12-30 | 20 | 74 | 12 | 139 | 6 | 422 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [process-compose_checksums.txt](https://github.com/F1bonacc1/process-compose/releases/download/v1.124.0/process-compose_checksums.txt) | 804 B | `other` |
-| [process-compose_darwin_amd64.tar.gz](https://github.com/F1bonacc1/process-compose/releases/download/v1.124.0/process-compose_darwin_amd64.tar.gz) | 15.5 MiB | `native/darwin/x64` |
-| [process-compose_darwin_arm64.tar.gz](https://github.com/F1bonacc1/process-compose/releases/download/v1.124.0/process-compose_darwin_arm64.tar.gz) | 14.6 MiB | `native/darwin/arm64` |
-| [process-compose_linux_386.tar.gz](https://github.com/F1bonacc1/process-compose/releases/download/v1.124.0/process-compose_linux_386.tar.gz) | 14.7 MiB | `native/unknown` |
-| [process-compose_linux_amd64.tar.gz](https://github.com/F1bonacc1/process-compose/releases/download/v1.124.0/process-compose_linux_amd64.tar.gz) | 15.4 MiB | `native/linux/x64` |
-| [process-compose_linux_arm.tar.gz](https://github.com/F1bonacc1/process-compose/releases/download/v1.124.0/process-compose_linux_arm.tar.gz) | 14.8 MiB | `native/linux/arm` |
-| [process-compose_linux_arm64.tar.gz](https://github.com/F1bonacc1/process-compose/releases/download/v1.124.0/process-compose_linux_arm64.tar.gz) | 14.2 MiB | `native/linux/arm64` |
-| [process-compose_windows_amd64.zip](https://github.com/F1bonacc1/process-compose/releases/download/v1.124.0/process-compose_windows_amd64.zip) | 15.5 MiB | `native/win/x64` |
-| [process-compose_windows_arm64.zip](https://github.com/F1bonacc1/process-compose/releases/download/v1.124.0/process-compose_windows_arm64.zip) | 14.1 MiB | `native/win/arm64` |
-
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/process-compose) 上共有 **14** 个发行版报告此项目。**7** 个 ✅ 已是最新上游版本，**6** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Arch | `1.124.0` | ✅ latest |
-| Nix unstable | `1.124.0` | ✅ latest |
+| [process-compose_checksums.txt](https://github.com/F1bonacc1/process-compose/releases/download/v1.130.0/process-compose_checksums.txt) | 804 B | `other` |
+| [process-compose_darwin_amd64.tar.gz](https://github.com/F1bonacc1/process-compose/releases/download/v1.130.0/process-compose_darwin_amd64.tar.gz) | 16.6 MiB | `native/darwin/x64` |
+| [process-compose_darwin_arm64.tar.gz](https://github.com/F1bonacc1/process-compose/releases/download/v1.130.0/process-compose_darwin_arm64.tar.gz) | 15.6 MiB | `native/darwin/arm64` |
+| [process-compose_linux_386.tar.gz](https://github.com/F1bonacc1/process-compose/releases/download/v1.130.0/process-compose_linux_386.tar.gz) | 15.6 MiB | `native/unknown` |
+| [process-compose_linux_amd64.tar.gz](https://github.com/F1bonacc1/process-compose/releases/download/v1.130.0/process-compose_linux_amd64.tar.gz) | 16.4 MiB | `native/linux/x64` |
+| [process-compose_linux_arm.tar.gz](https://github.com/F1bonacc1/process-compose/releases/download/v1.130.0/process-compose_linux_arm.tar.gz) | 15.7 MiB | `native/linux/arm` |
+| [process-compose_linux_arm64.tar.gz](https://github.com/F1bonacc1/process-compose/releases/download/v1.130.0/process-compose_linux_arm64.tar.gz) | 15.1 MiB | `native/linux/arm64` |
+| [process-compose_windows_amd64.zip](https://github.com/F1bonacc1/process-compose/releases/download/v1.130.0/process-compose_windows_amd64.zip) | 16.6 MiB | `native/win/x64` |
+| [process-compose_windows_arm64.zip](https://github.com/F1bonacc1/process-compose/releases/download/v1.130.0/process-compose_windows_arm64.zip) | 15.1 MiB | `native/win/arm64` |
 
 ## 改进这些数据
 
@@ -87,4 +78,4 @@ process-compose 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/i
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261219.yml` · 2026-12-19T05:44:55Z._
+_数据快照: `data/card/261220.yml` · 2026-12-20T06:00:17Z._
