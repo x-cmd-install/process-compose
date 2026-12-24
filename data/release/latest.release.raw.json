@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 804,
       "digest": "sha256:db05f0c7670eb78995f1ba81e37e637c64674bc1a44a92755e53982bed6b54b4",
-      "download_count": 820,
+      "download_count": 984,
       "created_at": "2026-12-19T22:43:39Z",
       "updated_at": "2026-12-19T22:43:39Z",
       "browser_download_url": "https://github.com/F1bonacc1/process-compose/releases/download/v1.130.0/process-compose_checksums.txt"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 17376547,
       "digest": "sha256:da659f04011cf4a03556f487114328d9ab8d46e2a5f61a2f158d1fed968e9191",
-      "download_count": 27,
+      "download_count": 31,
       "created_at": "2026-12-19T22:43:39Z",
       "updated_at": "2026-12-19T22:43:49Z",
       "browser_download_url": "https://github.com/F1bonacc1/process-compose/releases/download/v1.130.0/process-compose_darwin_amd64.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 16342412,
       "digest": "sha256:a25a32ef5736efe34ed6f18829b63479782654e9dadc9a11fe1fa11e7d4a2b29",
-      "download_count": 1186,
+      "download_count": 1506,
       "created_at": "2026-12-19T22:43:39Z",
       "updated_at": "2026-12-19T22:43:49Z",
       "browser_download_url": "https://github.com/F1bonacc1/process-compose/releases/download/v1.130.0/process-compose_darwin_arm64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 16359743,
       "digest": "sha256:8ef72352013377aea92e15b8a870d8eb2d249a76be4ab24bd3c085b9b755203b",
-      "download_count": 12,
+      "download_count": 14,
       "created_at": "2026-12-19T22:43:39Z",
       "updated_at": "2026-12-19T22:43:49Z",
       "browser_download_url": "https://github.com/F1bonacc1/process-compose/releases/download/v1.130.0/process-compose_linux_386.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 17238724,
       "digest": "sha256:b95b4f5285824252dbc57bad847d44c87abf9e14e2d5f8eb4e530d526c792504",
-      "download_count": 2448,
+      "download_count": 3781,
       "created_at": "2026-12-19T22:43:39Z",
       "updated_at": "2026-12-19T22:43:49Z",
       "browser_download_url": "https://github.com/F1bonacc1/process-compose/releases/download/v1.130.0/process-compose_linux_amd64.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 16465397,
       "digest": "sha256:7404a878adac003103366c867accd3a6b3ad4d17cfe477b1b0d27e218924be86",
-      "download_count": 10,
+      "download_count": 12,
       "created_at": "2026-12-19T22:43:39Z",
       "updated_at": "2026-12-19T22:43:49Z",
       "browser_download_url": "https://github.com/F1bonacc1/process-compose/releases/download/v1.130.0/process-compose_linux_arm.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 15824422,
       "digest": "sha256:dfc9200f1d27f07a89598e82a6bca47325c14885b7d8f0c8df3fcbebcdc271ee",
-      "download_count": 612,
+      "download_count": 807,
       "created_at": "2026-12-19T22:43:39Z",
       "updated_at": "2026-12-19T22:43:50Z",
       "browser_download_url": "https://github.com/F1bonacc1/process-compose/releases/download/v1.130.0/process-compose_linux_arm64.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 17380285,
       "digest": "sha256:295ff33e891c010c7236e45939df8a53e3acda6f46017a9e1f44ac6ccbebe34e",
-      "download_count": 177,
+      "download_count": 217,
       "created_at": "2026-12-19T22:43:39Z",
       "updated_at": "2026-12-19T22:43:49Z",
       "browser_download_url": "https://github.com/F1bonacc1/process-compose/releases/download/v1.130.0/process-compose_windows_amd64.zip"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 15784107,
       "digest": "sha256:d93f9ba6b1292ad995a53dd653b8a7307fcde596e2acfd52c396c5b48887becd",
-      "download_count": 60,
+      "download_count": 73,
       "created_at": "2026-12-19T22:43:39Z",
       "updated_at": "2026-12-19T22:43:49Z",
       "browser_download_url": "https://github.com/F1bonacc1/process-compose/releases/download/v1.130.0/process-compose_windows_arm64.zip"
