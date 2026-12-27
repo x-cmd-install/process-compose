@@ -3,8 +3,8 @@
   binnames:
     - process-compose
   visiblename: process-compose
-  version: 1.124.0
-  origversion: 1.124.0-alt1
+  version: 1.130.0
+  origversion: 1.130.0-alt1
   status: newest
   summary: Process Compose is a simple and flexible scheduler and orchestrator to manage non-containerized applications.
   maintainers:
@@ -18,8 +18,8 @@
   srcname: process-compose
   binname: process-compose
   visiblename: process-compose
-  version: 1.124.0
-  origversion: 1.124.0-1
+  version: 1.130.0
+  origversion: 1.130.0-1
   status: newest
   summary: A simple and flexible scheduler and orchestrator to manage non-containerized applications
   licenses:
@@ -43,7 +43,7 @@
   visiblename: process-compose
   version: 1.124.0
   origversion: 1.124.0-1
-  status: newest
+  status: outdated
   summary: A simple and flexible scheduler and orchestrator to manage non-containerized applications
   licenses:
     - Apache-2.0
@@ -54,7 +54,7 @@
   visiblename: process-compose
   version: 1.124.0
   origversion: 1.124.0-1
-  status: newest
+  status: outdated
   summary: A simple and flexible scheduler and orchestrator to manage non-containerized applications
   licenses:
     - Apache-2.0
@@ -63,8 +63,8 @@
   srcname: process-compose
   binname: process-compose
   visiblename: process-compose
-  version: 1.124.0
-  origversion: 1.124.0-1
+  version: 1.130.0
+  origversion: 1.130.0-1
   status: newest
   summary: A simple and flexible scheduler and orchestrator to manage non-containerized applications
   licenses:
@@ -140,7 +140,7 @@
   visiblename: process-compose
   version: 1.124.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Simple and flexible scheduler and orchestrator to manage non-containerized applications
   maintainers:
     - thenonameguy24@gmail.com
@@ -150,8 +150,20 @@
   subrepo: extras
   binname: process-compose
   visiblename: process-compose
-  version: 1.124.0
+  version: 1.130.0
   origversion: null
   status: newest
+  licenses:
+    - Apache-2.0
+- repo: vaur
+  srcname: process-compose-git
+  binname: process-compose-git
+  visiblename: process-compose-git
+  version: 1.87.0.r17.gf9114c3
+  origversion: 1.87.0.r17.gf9114c3-1
+  status: rolling
+  summary: A simple and flexible scheduler and orchestrator to manage non-containerized applications
+  maintainers:
+    - ggorg@aur
   licenses:
     - Apache-2.0
