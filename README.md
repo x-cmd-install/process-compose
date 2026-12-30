@@ -14,11 +14,11 @@ x install process-compose
 
 ## Code insight
 
-Total: **58,622** lines of code across **413** files in the top 5 languages.
+Total: **59,841** lines of code across **423** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 45,437 | 3,961 | 4,826 | 281 |
+| Go | 46,656 | 3,987 | 4,929 | 291 |
 | Json | 4,525 | 0 | 0 | 14 |
 | Yaml | 4,298 | 119 | 306 | 84 |
 | Python | 1,453 | 47 | 251 | 13 |
@@ -33,27 +33,27 @@ Total: **58,622** lines of code across **413** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.130.0` (2026-12-19)
-- **Last commit**: 2026-12-28
+- **Last commit**: 2026-12-29
 - **Assets in release**: 9
 
 ## Popularity
 
-- **Stars**: 3,014 · **Forks**: 177 · **Open issues**: 319 · **Contributors**: 74
+- **Stars**: 3,016 · **Forks**: 177 · **Open issues**: 319 · **Contributors**: 78
 
 ## Totals (cumulative)
 
-- **Releases**: 74 · **Merged PRs**: 136 · **Open PRs**: 12 · **Closed issues**: 314 · **Open issues**: 5 · **Commits**: 965
+- **Releases**: 74 · **Merged PRs**: 142 · **Open PRs**: 11 · **Closed issues**: 314 · **Open issues**: 5 · **Commits**: 971
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 1 | 19 | 6 | 1 | 0 | 34 |
-| last60d | 2026-10-30 | 1 | 22 | 7 | 7 | 0 | 42 |
-| 90d | 2026-09-30 | 2 | 29 | 8 | 13 | 2 | 62 |
-| last180d | 2026-07-02 | 4 | 33 | 9 | 37 | 2 | 97 |
-| 360d | 2026-01-03 | 11 | 48 | 11 | 73 | 3 | 222 |
-| last720d | 2025-01-08 | 20 | 89 | 12 | 139 | 5 | 463 |
+| 30d | 2026-11-30 | 1 | 25 | 5 | 1 | 0 | 40 |
+| last60d | 2026-10-31 | 1 | 28 | 6 | 7 | 0 | 48 |
+| 90d | 2026-10-01 | 2 | 35 | 7 | 13 | 2 | 68 |
+| last180d | 2026-07-03 | 4 | 39 | 8 | 37 | 2 | 103 |
+| 360d | 2026-01-04 | 10 | 54 | 10 | 73 | 3 | 228 |
+| last720d | 2025-01-09 | 20 | 95 | 10 | 139 | 5 | 468 |
 
 ## Release assets
 
@@ -78,4 +78,4 @@ Install metadata for process-compose lives in the [x-cmd/install](https://github
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:51:37Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T07:19:20Z._
